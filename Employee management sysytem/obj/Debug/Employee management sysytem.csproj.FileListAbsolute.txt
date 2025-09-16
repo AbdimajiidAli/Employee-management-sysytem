@@ -1,0 +1,20 @@
+C:\Users\KCT\source\repos\Employee management sysytem\bin\Debug\Employee management sysytem.exe.config
+C:\Users\KCT\source\repos\Employee management sysytem\bin\Debug\Employee management sysytem.exe
+C:\Users\KCT\source\repos\Employee management sysytem\bin\Debug\Employee management sysytem.pdb
+C:\Users\KCT\source\repos\Employee management sysytem\bin\Debug\CircularProgressBar.dll
+C:\Users\KCT\source\repos\Employee management sysytem\bin\Debug\WinFormAnimation.dll
+C:\Users\KCT\source\repos\Employee management sysytem\bin\Debug\CircularProgressBar.xml
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee management sysytem.csproj.AssemblyReference.cache
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee_management_sysytem.Form1.resources
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee_management_sysytem.Properties.Resources.resources
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee management sysytem.csproj.GenerateResource.cache
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee management sysytem.csproj.CoreCompileInputs.cache
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee.20CB24F6.Up2Date
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee management sysytem.exe
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee management sysytem.pdb
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee_management_sysytem.Loginform.resources
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee_management_sysytem.Dashboard.resources
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee_management_sysytem.register.resources
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee_management_sysytem.Attendence.resources
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee_management_sysytem.signup.resources
+C:\Users\KCT\source\repos\Employee management sysytem\obj\Debug\Employee_management_sysytem.Salaryform.resources
